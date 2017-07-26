@@ -50,10 +50,11 @@ Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
             </tr>
           {{/each}}
 ```
-in code `folder.periodType` is return three periods 
+in code `folder.periodType` is return one period from 
 1. month
 2. quarter
 3. annual
+
 
 
 
