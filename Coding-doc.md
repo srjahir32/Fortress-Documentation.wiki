@@ -119,12 +119,35 @@ Green color is define when there is file. when user move file from Submit Docume
  or 'search'.
     
 2) contextmenuFileId
+   ##### Path
+   Set: `imports/ui/components/tabPanels/files/file.js`
+   line number 26,33,40
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 48,183,268,
+   `imports/ui/components/tabPanels/documents.js`
+   line number 119,201,212,217
+
    Use for move file, Edit file ,delete file, view information of file and restore file.
    `Session.set('contextmenuFileId',FileId)'
    `Session.get('contextmenuFileId')`
    
     FileId is Selected file id
 3) assignFolderId
+   ##### Path
+   Set: 
+  `imports/ui/components/tabPanels/documents.js`
+   line number 201
+   `imports/ui/components/folders-treeF.js` 
+   line number 211
+   `imports/ui/components/folders-treeP.js` 
+   line number 203
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 49,163,175,224
+   `imports/ui/components/tabPanels/documents.js`
+   line number 40
+
    Use for assign a file to selected folder
 
    `Session.set('assignFolderId',FolderId)'
