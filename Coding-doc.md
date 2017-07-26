@@ -175,4 +175,30 @@ Green color is define when there is file. when user move file from Submit Docume
    `Session.get('url')`
    
     Url is selected file url
-10) 
+10) fileToShowId
+   Use when user select file
+ 
+   `Session.set('fileToShowId',FileId)'
+   `Session.get('fileToShowId')`
+   
+    FileId is selected file id
+11) activeLicenseeId
+    `activeLicenseeId` store current user is for know user is licence or admin or superAdmin
+    
+   `Session.set('activeLicenseeId',userId)'
+   `Session.get('activeLicenseeId')`
+   
+    userId is selected user id or login User id
+12) jstree-data
+    `jstree-data` store tree folder data
+    
+   `Session.set('jstree-data',folders)'
+   `Session.get('jstree-data')`
+   
+13) search_criteria
+  Use for search file 
+   `Session.set('search_criteria',SearchResult)'
+   `Session.get('search_criteria')`
+
+    `SearchResult` is search string
+
