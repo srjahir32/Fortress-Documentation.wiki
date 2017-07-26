@@ -106,6 +106,12 @@ Green color is define when there is file. when user move file from Submit Docume
 ### Session variables
 
 1) headerTab
+   ##### Path
+   Set: /imports/ui/components/header.js
+   line number 46
+   Get: imports/ui/components/tabPanels/administration.js
+   line number 246
+
    `Session.set('headerTab',headerTab)`
    `Session.get('headerTab')`
   
