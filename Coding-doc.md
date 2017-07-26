@@ -113,5 +113,44 @@ Green color is define when there is file. when user move file from Submit Docume
 
 ### Session variable
 
+1) headerTab
+   `Session.set('headerTab',headerTab)`
+   `Session.get('headerTab')`
+  
+   `headerTab` is any from 'financialDashboard', 'PersonalDashboard','documents', 'submitDocuments', 
+ or 'search'.
+    
+2) contextmenuFileId
+   Use for move file, Edit file ,delete file, view information of file and restore file.
+   `Session.set('contextmenuFileId',FileId)'
+   `Session.get('contextmenuFileId')`
+   
+    FileId is Selected file id
+3) assignFolderId
+   Use for assign a file to selected folder
 
-
+   `Session.set('assignFolderId',FolderId)'
+   `Session.get('assignFolderId')`
+   
+    FolderId is Selected folder id
+4) EditInfo
+   Use for edit selected file
+ 
+   `Session.set('EditInfo',FileId)'
+   `Session.get('EditInfo')`
+   
+    FileId is Selected file id 
+5) viewInfo
+   Use for view information of selected file
+ 
+   `Session.set('viewInfo',FileId)'
+   `Session.get('viewInfo')`
+   
+    FileId is Selected file id 
+6) EyeviewFile
+    Use for view file in full screen
+ 
+   `Session.set('EyeviewFile',FileId)'
+   `Session.get('EyeviewFile')`
+   
+    FileId is Selected file id 
