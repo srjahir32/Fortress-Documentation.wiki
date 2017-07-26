@@ -155,6 +155,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FolderId is Selected folder id
 4) EditInfo
+   ##### Path
+   Set: 
+  `/imports/ui/components/tabPanels/documents.js`
+   line number 204,209,216
+   
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 88,141,225,268,324
+
    Use for edit selected file
  
    `Session.set('EditInfo',FileId)'
@@ -162,6 +171,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FileId is Selected file id 
 5) viewInfo
+   ##### Path
+   Set: 
+  `/imports/ui/components/tabPanels/documents.js`
+   line number 270
+   
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 100
+
    Use for view information of selected file
  
    `Session.set('viewInfo',FileId)'
@@ -169,6 +187,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FileId is Selected file id 
 6) EyeviewFile
+   ##### Path
+   Set: 
+  `imports/ui/components/tabPanels/files/file.js`
+   line number 212
+   
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 104
+
     Use for view file in full screen
  
    `Session.set('EyeviewFile',FileId)'
@@ -176,6 +203,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FileId is Selected file id 
 7) DeleteFile
+   ##### Path
+   Set: 
+  `imports/ui/components/tabPanels/documents.js`
+   line number 267
+   
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 147,395
+
     Use for delete selected file
  
    `Session.set('DeleteFile',FileId)'
@@ -183,6 +219,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FileId is Selected file id 
 8) Restore
+   ##### Path
+   Set: 
+  `imports/ui/components/tabPanels/documents.js`
+   line number 212
+   
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 157,495
+
    Use for restore selected file from archive folder
  
    `Session.set('Restore',FileId)'
@@ -190,6 +235,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FileId is Selected file id 
 9) url
+   ##### Path
+   Set: 
+  `imports/ui/components/tabPanels/documents.js`
+   line number 137,331,361
+   
+   Get: 
+  `imports/ui/components/tabPanels/document-settings.js`
+   line number 188
+
    Use for get temporary url after send get requirest
  
    `Session.set('url',Url)'
@@ -197,6 +251,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     Url is selected file url
 10) fileToShowId
+   ##### Path
+   Set: 
+  `imports/ui/components/tabPanels/submitDocuments.js`
+   line number 101
+   
+   Get: 
+  `imports/ui/components/tabPanels/submitDocuments.js`
+   line number 90
+
    Use when user select file
  
    `Session.set('fileToShowId',FileId)'
@@ -204,6 +267,15 @@ Green color is define when there is file. when user move file from Submit Docume
    
     FileId is selected file id
 11) activeLicenseeId
+   ##### Path
+   Set: 
+  `imports/ui/components/licenseeDropdown.js`
+   line number 55
+   
+   Get: 
+  `imports/ui/components/tabPanels/documents.js`
+   line number 123,168,220,274,317
+
     `activeLicenseeId` store current user is for know user is licence or admin or superAdmin
     
    `Session.set('activeLicenseeId',userId)'
@@ -211,12 +283,30 @@ Green color is define when there is file. when user move file from Submit Docume
    
     userId is selected user id or login User id
 12) jstree-data
+   ##### Path
+   Set: 
+  `imports/ui/components/folders-treeF.js`
+   line number 297
+   
+   Get: 
+  `imports/ui/components/folders-treeF.js`
+   line number 47
+
     `jstree-data` store tree folder data
     
    `Session.set('jstree-data',folders)'
    `Session.get('jstree-data')`
    
 13) search_criteria
+   ##### Path
+   Set: 
+  `fortress/imports/ui/components/header.js`
+   line number 64
+   
+   Get: 
+  `imports/ui/components/tabPanels/search.js`
+   line number 17
+
   Use for search file 
    `Session.set('search_criteria',SearchResult)'
    `Session.get('search_criteria')`
