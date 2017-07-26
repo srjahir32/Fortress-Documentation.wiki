@@ -4,17 +4,17 @@ Welcome to the Fortress-Documentation wiki!
 Html file Path :- imports/ui/components/tabPanels/financialDashboard.html
 Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
 
-``` {{#each folder in folders folderTemplate._id }}
-     <tr>
-       <th scope="row" id={{folder._id}} style="padding-left: 14px;">
-          <input type="checkbox" class="tableCheckbox">
-          {{folder.title}}
-       </th>
-       
-       {{#if $equal folder.periodType "month"}}
+``` 
+          {{#each folder in folders folderTemplate._id }}
+            <tr>
+              <th scope="row" id={{folder._id}} style="padding-left: 14px;">
+                <input type="checkbox" class="tableCheckbox">
+                {{folder.title}}
+              </th>
+              {{#if $equal folder.periodType "month"}}
                 {{#each period in periodTemplate "month" folder}}
-                {{#if period.fileId}}
-                  <td id={{period._id}} fileId={{period.fileId}} style="background-color: {{period.color}}"><a  data-taggroup={{period.fileId}} class="viewDoc" target="_blank" style="display: block;">&nbsp;</a></td>
+                  {{#if period.fileId}}
+                    <td id={{period._id}} fileId={{period.fileId}} style="background-color: {{period.color}}"><a  data-taggroup={{period.fileId}} class="viewDoc" target="_blank" style="display: block;">&nbsp;</a></td>
                 {{else}}
                   <td id={{period._id}} fileId={{period.fileId}} style="background-color: {{period.color}}"></td>
                 {{/if}}
@@ -48,4 +48,6 @@ Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
                 <td colspan="2"></td>
               {{/if}}
             </tr>
-          {{/each}}```
+          {{/each}}
+```
+
