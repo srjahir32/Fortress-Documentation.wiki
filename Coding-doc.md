@@ -1,8 +1,8 @@
 Welcome to the Fortress-Documentation wiki!
 ### Financial Deshborad Green color view 
 
-Html file Path :- imports/ui/components/tabPanels/financialDashboard.html
-Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
+**Html file Path** :- imports/ui/components/tabPanels/financialDashboard.html <br>
+**Js file Path** :- imports/ui/components/tabPanels/financialDashboard.js
 
 #### HTML
 
@@ -92,26 +92,18 @@ Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
         });
     },
 ```
-Once user create folder there is two filed is important Accout open and Account close date and periodType.
-periodType is one from 
-1. month
-2. quarter
-3. annual
 
-Usig Accout open and Account close date i'll give red color in Dashbord and will create periods between Account open and close date.
 
-Once user is moving file into Folder there will Periods  between Account Open date and Account close date filed user can select multiple period from drop down list .
-
-in code `folder.periodType` if period type is month than it will exicute `{{#each period in periodTemplate "month" folder}}` from here to `{{/each}}` in code.
+In code `folder.periodType` if period type is month than it will exicute `{{#each period in periodTemplate "month" folder}}` from here to `{{/each}}` in code.
 
 In financial Dashboard there will red and green color.
 
 Red color is define when period between Account open and Account close date. if box is from Account open and close date than it's color is red. in code `{{period.color}}` is red.
 
-Green color is define when there is file. when user move file from Submit Document to Document and select folder at that time user will select multiple or one period from periods list and click on submit button at that time data base will update with `period.fileId` default it will `null`. if there is `period.fileId` is not null than box will green. When user click on that Green color box it will open file in new tab.
+Green color is define when there is file. when user move file from Submit Document to Document and select folder at that time user will select multiple or one period from periods list and click on submit button, at that time database will updated with `period.fileId` . default it is `null`. It there is File Id in `period.fileId`, that month will be green on dashboard.
 
 
-### Session variable
+### Session variables
 
 1) headerTab
    `Session.set('headerTab',headerTab)`
