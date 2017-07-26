@@ -123,6 +123,7 @@ Green color is define when there is file. when user move file from Submit Docume
    ##### Path
    Set: `imports/ui/components/tabPanels/files/file.js`
    line number 26,33,40
+
    Get: 
   `imports/ui/components/tabPanels/document-settings.js`
    line number 48,183,268,
@@ -143,6 +144,7 @@ Green color is define when there is file. when user move file from Submit Docume
    line number 211
    `imports/ui/components/folders-treeP.js` 
    line number 203
+
    Get: 
   `imports/ui/components/tabPanels/document-settings.js`
    line number 49,163,175,224
