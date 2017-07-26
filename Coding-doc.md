@@ -154,3 +154,25 @@ Green color is define when there is file. when user move file from Submit Docume
    `Session.get('EyeviewFile')`
    
     FileId is Selected file id 
+7) DeleteFile
+    Use for delete selected file
+ 
+   `Session.set('DeleteFile',FileId)'
+   `Session.get('DeleteFile')`
+   
+    FileId is Selected file id 
+8) Restore
+   Use for restore selected file from archive folder
+ 
+   `Session.set('Restore',FileId)'
+   `Session.get('Restore')`
+   
+    FileId is Selected file id 
+9) url
+   Use for get temporary url after send get requirest
+ 
+   `Session.set('url',Url)'
+   `Session.get('url')`
+   
+    Url is selected file url
+10) 
