@@ -4,7 +4,7 @@ Welcome to the Fortress-Documentation wiki!
 Html file Path :- imports/ui/components/tabPanels/financialDashboard.html
 Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
 
-## HTML
+#### HTML
 
 ``` 
           {{#each folder in folders folderTemplate._id }}
@@ -53,7 +53,7 @@ Js file Path :- imports/ui/components/tabPanels/financialDashboard.js
           {{/each}}
 ```
 
-## Js
+#### Js
 ```
     periodTemplate(type, folder) {
         const year = (new Date()).getFullYear();
