@@ -29,3 +29,53 @@ https://shadiswipe.herokuapp.com/getUserDetails
     }
 }
 ````
+
+## 2. Edit User Details
+Send `POST` request to `/editUser` 
+#### Parameter
+* email(String)*
+* facebookUserLink(Sting)
+* name(Sting)
+* phone(Integer)
+* username(Sting)
+* gender(Sting)
+* dob(Sting)
+* password(Sting)
+* description(Sting)
+* materialStatus(Sting)
+* city(Sting)
+* state(Sting)
+* locationLatitude(Sting)
+* locationLongitude(Sting)
+* profileImage(Sting)
+* age(Integer)
+* religion(Sting)
+* caste(Sting)
+* physicalDisability(Sting)
+* education(Sting)
+* education_in(Sting)
+* hobbies(Sting)
+* profession(Sting)
+* height(Sting)
+* siblings(Sting)
+* annualIncome(Sting)
+* smoke(Sting)
+* drink(Sting)
+* diet(Sting)
+* familyValues(Sting)
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/json' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/editUser
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": "success",
+    "message": "User details updated successfully"
+}
+````
