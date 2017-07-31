@@ -1,8 +1,5 @@
-## End point
-### https://shadiswipe.herokuapp.com/
-
 ## 1. Get User Details
-Send `POST` request to `/getUserDetails` 
+Send `POST` request to `https://shadiswipe.herokuapp.com/getUserDetails` 
 #### Parameter
 * accessToken(String)
 
@@ -19,21 +16,22 @@ https://shadiswipe.herokuapp.com/getUserDetails
     "code": 200,
     "status": "success",
     "message": "User alredy exist",
-    "newUser":false,
-    "token":"EAAEMsCZB1sRYBAAnkYzJyiVxCXS6ZAdg5jdbsfPMs0M1rnZBKdEZBIQDLTaZAmXdTsXml7SZBQG4FCNBjZAV..."
+    "newUser": false,
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRyYWl5YW5p....",
     "data": {
         "_id": "597c78f9f99f9d0fadd700f4",
         "fb_id": "1575184835866452",
         "name": "Tejas Raiyani",
         "email": "traiyani75@gmail.com",
         "gender": "male",
-        "birthday": "01/16/1993"
+        "birthday": "01/16/1993",
+        "city": "surat"
     }
 }
 ````
 
 ## 2. Edit User Details
-Send `POST` request to `/editUser` 
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser` 
 #### Parameter
 * token(String)*
 * facebookUserLink(Sting)
@@ -78,6 +76,17 @@ https://shadiswipe.herokuapp.com/editUser
 {
     "code": 200,
     "status": "success",
-    "message": "User details updated successfully"
+    "message": "User details updated successfully",
+    "data": [
+        {
+            "_id": "597c78f9f99f9d0fadd700f4",
+            "fb_id": "1575184835866452",
+            "name": "Tejas Raiyani",
+            "email": "traiyani75@gmail.com",
+            "gender": "male",
+            "birthday": "01/16/1993",
+            "city": "ahmdabad"
+        }
+    ]
 }
 ````
