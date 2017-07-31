@@ -1,6 +1,6 @@
-### Facebook apis
+## Facebook apis
 
-## 1. Login using facebook token
+### 1. Login using facebook token
 Send `POST` request to `https://shadiswipe.herokuapp.com/signin` 
 #### Parameter
 * accessToken(String)
@@ -32,7 +32,7 @@ https://shadiswipe.herokuapp.com/signin
 }
 ````
 
-## 2. Edit User Details
+### 2. Edit User Details
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser` 
 #### Parameter
 * token(String)*
@@ -94,7 +94,7 @@ https://shadiswipe.herokuapp.com/editUser
     ]
 }
 ````
-## 3. Get User Details
+### 3. Get User Details
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetails` 
 #### Parameter
 * token(String)
@@ -126,9 +126,9 @@ https://shadiswipe.herokuapp.com/api/viewDetails
 }
 ````
 
-### Phone api
+## Phone api
 
-## 1. Login using phone number
+### 1. Login using phone number
 Send `POST` request to `https://shadiswipe.herokuapp.com/phoneSignin` 
 #### Parameter
 * phone(String/Number)
@@ -155,7 +155,7 @@ https://shadiswipe.herokuapp.com/phoneSignin
 }
 ````
 
-## 2. Edit User Details
+### 2. Edit User Details
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUserphone` 
 #### Parameter
 * token(String)*
@@ -213,7 +213,7 @@ https://shadiswipe.herokuapp.com/editUserphone
     ]
 }
 ````
-## 3. Get User Details
+### 3. Get User Details
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetailsphone` 
 #### Parameter
 * token(String)
