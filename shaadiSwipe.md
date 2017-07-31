@@ -1,4 +1,4 @@
-## 1. Get User Details
+## 1. Login using facebook token
 Send `POST` request to `https://shadiswipe.herokuapp.com/getUserDetails` 
 #### Parameter
 * accessToken(String)
@@ -8,7 +8,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/getUserDetails`
 curl -X POST \
 -H 'Content-Type: application/json' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/getUserDetails
+https://shadiswipe.herokuapp.com/api/getUserDetails
 ````
 **Response:**
 ````    
@@ -77,6 +77,37 @@ https://shadiswipe.herokuapp.com/editUser
     "code": 200,
     "status": "success",
     "message": "User details updated successfully",
+    "data": [
+        {
+            "_id": "597c78f9f99f9d0fadd700f4",
+            "fb_id": "1575184835866452",
+            "name": "Tejas Raiyani",
+            "email": "traiyani75@gmail.com",
+            "gender": "male",
+            "birthday": "01/16/1993",
+            "city": "ahmdabad"
+        }
+    ]
+}
+````
+## 3. Get User Details
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetails` 
+#### Parameter
+* token(String)
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/json' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/viewDetails
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": "success",
+    "message": "User details get.",
     "data": [
         {
             "_id": "597c78f9f99f9d0fadd700f4",
