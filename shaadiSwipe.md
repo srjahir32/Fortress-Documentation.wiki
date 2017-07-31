@@ -33,7 +33,7 @@ https://shadiswipe.herokuapp.com/getUserDetails
 ## 2. Edit User Details
 Send `POST` request to `/editUser` 
 #### Parameter
-* email(String)*
+* token(String)*
 * facebookUserLink(Sting)
 * name(Sting)
 * phone(Integer)
