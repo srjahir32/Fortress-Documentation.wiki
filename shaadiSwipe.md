@@ -42,6 +42,8 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser`
 * dob(Sting)
 * password(Sting)
 * description(Sting)
+* aboutyou(String)
+* language(String)
 * materialStatus(Sting)
 * city(Sting)
 * state(Sting)
