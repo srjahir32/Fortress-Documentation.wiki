@@ -1,5 +1,5 @@
 ## 1. Login using facebook token
-Send `POST` request to `https://shadiswipe.herokuapp.com/getUserDetails` 
+Send `POST` request to `https://shadiswipe.herokuapp.com/signin` 
 #### Parameter
 * accessToken(String)
 
@@ -8,7 +8,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/getUserDetails`
 curl -X POST \
 -H 'Content-Type: application/json' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/getUserDetails
+https://shadiswipe.herokuapp.com/signin
 ````
 **Response:**
 ````    
