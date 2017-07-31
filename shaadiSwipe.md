@@ -19,6 +19,8 @@ https://shadiswipe.herokuapp.com/getUserDetails
     "code": 200,
     "status": "success",
     "message": "User alredy exist",
+    "newUser":false,
+    "token":"EAAEMsCZB1sRYBAAnkYzJyiVxCXS6ZAdg5jdbsfPMs0M1rnZBKdEZBIQDLTaZAmXdTsXml7SZBQG4FCNBjZAV..."
     "data": {
         "_id": "597c78f9f99f9d0fadd700f4",
         "fb_id": "1575184835866452",
