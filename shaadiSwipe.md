@@ -32,7 +32,39 @@ https://shadiswipe.herokuapp.com/signin
 }
 ````
 
-### 2. Edit User Details
+
+
+## Phone api
+
+### 1. Login using phone number
+Send `POST` request to `https://shadiswipe.herokuapp.com/phoneSignin` 
+#### Parameter
+* phone(String/Number)
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/json' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/phoneSignin
+````
+**Response:**
+````    
+ {
+    "code": 200,
+    "status": "success",
+    "message": "New user created",
+    "newUser": true,
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwaG9uZSI6IjkwOTk...",
+    "data": {
+        "phone": "9099414493",
+        "_id": "597f303fcc2dc97cde26a888"
+    }
+}
+````
+## For Both
+
+### 1. Edit User Details
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser` 
 #### Parameter
 * token(String)*
@@ -94,7 +126,7 @@ https://shadiswipe.herokuapp.com/editUser
     ]
 }
 ````
-### 3. Get User Details
+### 2. Get User Details
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetails` 
 #### Parameter
 * token(String)
@@ -125,125 +157,7 @@ https://shadiswipe.herokuapp.com/api/viewDetails
     ]
 }
 ````
-
-## Phone api
-
-### 1. Login using phone number
-Send `POST` request to `https://shadiswipe.herokuapp.com/phoneSignin` 
-#### Parameter
-* phone(String/Number)
-
-**Example:**
-````
-curl -X POST \
--H 'Content-Type: application/json' \
--H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/phoneSignin
-````
-**Response:**
-````    
- {
-    "code": 200,
-    "status": "success",
-    "message": "New user created",
-    "newUser": true,
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwaG9uZSI6IjkwOTk...",
-    "data": {
-        "phone": "9099414493",
-        "_id": "597f303fcc2dc97cde26a888"
-    }
-}
-````
-
-### 2. Edit User Details
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUserphone` 
-#### Parameter
-* token(String)*
-* facebookUserLink(Sting)
-* name(Sting)
-* email(String)
-* username(Sting)
-* gender(Sting)
-* dob(Sting)
-* password(Sting)
-* description(Sting)
-* aboutyou(String)
-* language(String)
-* materialStatus(Sting)
-* city(Sting)
-* state(Sting)
-* locationLatitude(Sting)
-* locationLongitude(Sting)
-* profileImage(Sting)
-* age(Integer)
-* religion(Sting)
-* caste(Sting)
-* physicalDisability(Sting)
-* education(Sting)
-* education_in(Sting)
-* hobbies(Sting)
-* profession(Sting)
-* height(Sting)
-* siblings(Sting)
-* annualIncome(Sting)
-* smoke(Sting)
-* drink(Sting)
-* diet(Sting)
-* familyValues(Sting)
-
-**Example:**
-````
-curl -X POST \
--H 'Content-Type: application/json' \
--H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/editUserphone
-````
-**Response:**
-````    
-{
-    "code": 200,
-    "status": "success",
-    "message": "User details updated successfully",
-    "data": [
-        {
-            "_id": "597f303fcc2dc97cde26a888",
-            "phone": "9099414493",
-            "city": "ahmdabad"
-        }
-    ]
-}
-````
-### 3. Get User Details
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetailsphone` 
-#### Parameter
-* token(String)
-
-**Example:**
-````
-curl -X POST \
--H 'Content-Type: application/json' \
--H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/viewDetailsphone
-````
-**Response:**
-````    
-{
-    "code": 200,
-    "status": "success",
-    "message": "User details get.",
-    "data": [
-        {
-            "_id": "597f303fcc2dc97cde26a888",
-            "phone": "9099414493",
-            "city": "ahmdabad"
-        }
-    ]
-}
-````
-
-## For Both
-
-### 1. Settings
+### 3. Settings
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/settings` 
 #### Parameter
 * token(String)*
