@@ -8,7 +8,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/signin`
 **Example:**
 ````
 curl -X POST \
--H 'Content-Type: application/json' \
+-H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/signin
 ````
@@ -44,7 +44,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/phoneSignin`
 **Example:**
 ````
 curl -X POST \
--H 'Content-Type: application/json' \
+-H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/phoneSignin
 ````
@@ -103,7 +103,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser`
 **Example:**
 ````
 curl -X POST \
--H 'Content-Type: application/json' \
+-H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/editUser
 ````
@@ -134,7 +134,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetails`
 **Example:**
 ````
 curl -X POST \
--H 'Content-Type: application/json' \
+-H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/api/viewDetails
 ````
@@ -174,7 +174,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/settings`
 **Example:**
 ````
 curl -X POST \
--H 'Content-Type: application/json' \
+-H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/api/settings
 ````
@@ -207,7 +207,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/getsettings`
 **Example:**
 ````
 curl -X POST \
--H 'Content-Type: application/json' \
+-H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/api/getsettings
 ````
