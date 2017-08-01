@@ -198,3 +198,36 @@ https://shadiswipe.herokuapp.com/api/settings
     }
 }
 ````
+
+### 4. Get Settings
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/getsettings` 
+#### Parameter
+* token(String)*
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/json' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/getsettings
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "setting data get successfully...",
+    "data": {
+        "_id": "59801501a63e0a1c9a86bb7a",
+        "userID": "597f18d121745465ca4358a3",
+        "pluseUser": true,
+        "showMe": "female",
+        "ageRange": "18-25",
+        "maximumDistance": "50km",
+        "notificationNewMatches": true,
+        "notificationMessages": true,
+        "notificationMessagesLikes": false,
+        "notificationSuperLikes": true
+    }
+}
+````
