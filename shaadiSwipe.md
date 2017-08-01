@@ -240,3 +240,47 @@ https://shadiswipe.herokuapp.com/api/viewDetailsphone
     ]
 }
 ````
+
+## For Both
+
+### 1. Settings
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/settings` 
+#### Parameter
+* token(String)*
+* pluseUser(String)* [true/false]
+* showMe(String)* [male/female/both]
+* ageRange(String)* [18-25]
+* maximumDistance(String)* [250km]
+* notificationNewMatches(String)* [true/false]
+* notificationMessages(String)* [true/false]
+* notificationMessagesLikes(String)* [true/false]
+* notificationSuperLikes(String)* [true/false]
+
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/json' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/settings
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": "success",
+    "message": "setting created successfully... ",
+    "newData": true,
+    "data": {
+        "userID": "597f303fcc2dc97cde26a8",
+        "pluseUser": "true",
+        "showMe": "male",
+        "ageRange": "18-25",
+        "maximumDistance": "250km",
+        "notificationNewMatches": "true",
+        "notificationMessages": "true",
+        "notificationMessagesLikes": "true",
+        "notificationSuperLikes": "true"
+    }
+}
+````
