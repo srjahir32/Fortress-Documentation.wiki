@@ -231,3 +231,30 @@ https://shadiswipe.herokuapp.com/api/getsettings
     }
 }
 ````
+
+### 5. Upload image
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/uploadPhoto` 
+#### Parameter
+* token(String)*
+* file(String)* ["/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQ..."] Byte64 code of image , image type must be jpg
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/uploadPhoto
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "image inserted successfully...",
+    "data": {
+        "userID": "597f18d121745465ca4358a3",
+        "img": "https://shaadiswipe.s3.ca-central-1.amazonaws.com/profilePhotos/1501655708_597f18d121745465ca4358a3.jpg",
+        "_id": "598172a5aad0c03c197417d9"
+    }
+}
+````
