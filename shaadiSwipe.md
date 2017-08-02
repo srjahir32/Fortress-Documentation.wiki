@@ -259,7 +259,7 @@ https://shadiswipe.herokuapp.com/api/uploadPhoto
 }
 ````
 
-### 6. Upload image
+### 6. Delete image
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/deletePhoto` 
 #### Parameter
 * token(String)*
