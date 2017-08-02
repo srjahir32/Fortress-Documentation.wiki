@@ -258,3 +258,25 @@ https://shadiswipe.herokuapp.com/api/uploadPhoto
     }
 }
 ````
+
+### 6. Upload image
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/deletePhoto` 
+#### Parameter
+* token(String)*
+* imgId(String)* 
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/deletePhoto
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "Image deleted successfully..."
+}
+````
