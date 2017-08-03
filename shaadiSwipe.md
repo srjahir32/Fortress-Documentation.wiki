@@ -127,15 +127,14 @@ https://shadiswipe.herokuapp.com/editUser
 }
 ````
 ### 2. Get User Details
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/viewDetails` 
+Send `GET` request to `https://shadiswipe.herokuapp.com/api/viewDetails` 
 #### Parameter
 * token(String)
 
 **Example:**
 ````
-curl -X POST \
--H 'Content-Type: application/x-www-form-urlencoded' \
--H "AUTHORIZATION:  \
+curl -X GET \
+-H "token:token(String)  \
 https://shadiswipe.herokuapp.com/api/viewDetails
 ````
 **Response:**
