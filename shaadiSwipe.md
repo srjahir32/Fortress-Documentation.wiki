@@ -199,15 +199,14 @@ https://shadiswipe.herokuapp.com/api/settings
 ````
 
 ### 4. Get Settings
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/getsettings` 
+Send `GET` request to `https://shadiswipe.herokuapp.com/api/getsettings` 
 #### Parameter
 * token(String)*
 
 **Example:**
 ````
-curl -X POST \
--H 'Content-Type: application/x-www-form-urlencoded' \
--H "AUTHORIZATION:  \
+curl -X GET \
+-H "token:token(String) \
 https://shadiswipe.herokuapp.com/api/getsettings
 ````
 **Response:**
