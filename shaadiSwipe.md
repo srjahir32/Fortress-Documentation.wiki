@@ -278,3 +278,40 @@ https://shadiswipe.herokuapp.com/api/deletePhoto
     "message": "Image deleted successfully..."
 }
 ````
+
+### 7. Search users
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/search` 
+#### Parameter
+* token(String)*
+* age(String)* [18-25]
+* gender(String)* [male/female/both] 
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/search
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "User data get successfully...",
+    "data": [
+        {
+            "_id": "5982d043d0fd613cdb076864",
+            "facebookUserId": "1575184835866452",
+            "name": "Tejas Raiyani",
+            "email": "traiyani75@gmail.com",
+            "gender": "male",
+            "birthday": "01/16/1993",
+            "phone": null,
+            "age": 24,
+            "isUpdated": 1,
+            "dob": "01/16/1993"
+        }
+    ]
+}
+````
