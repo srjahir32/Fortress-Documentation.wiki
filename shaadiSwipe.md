@@ -280,16 +280,13 @@ https://shadiswipe.herokuapp.com/api/deletePhoto
 ````
 
 ### 7. Search users
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/search` 
+Send `GET` request to `https://shadiswipe.herokuapp.com/api/search` 
 #### Parameter
 * token(String)*
-* age(String)* [18-25]
-* gender(String)* [male/female/both] 
-* distance(String)* [50] //this will in km
+
 **Example:**
 ````
-curl -X POST \
--H 'Content-Type: application/x-www-form-urlencoded' \
+curl -X GET \
 -H "AUTHORIZATION:  \
 https://shadiswipe.herokuapp.com/api/search
 ````
