@@ -285,7 +285,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/search`
 * token(String)*
 * age(String)* [18-25]
 * gender(String)* [male/female/both] 
-
+* distance(String)* [50] //this will in km
 **Example:**
 ````
 curl -X POST \
@@ -301,6 +301,33 @@ https://shadiswipe.herokuapp.com/api/search
     "message": "User data get successfully...",
     "data": [
         {
+            "_id": "5982adb9cf35e000110209ef",
+            "phone": "1111111111",
+            "name": "new",
+            "gender": "male",
+            "aboutYou": "I m new",
+            "language": "Gujarati, Hindi, Kannada, Kashmiri",
+            "maritalStatus": "Single",
+            "cast": "patel",
+            "physicalDisability": "None",
+            "education": "Bachelors",
+            "educationIn": "Architecture",
+            "hobbies": "new",
+            "profession": "nee",
+            "height": "4' 10\"",
+            "sibling": "2",
+            "annualIncome": "<1,00,000",
+            "smoke": "No",
+            "drink": "No",
+            "diet": "Veg",
+            "familyValues": "Conservative",
+            "isUpdated": 1,
+            "locationLatitude": "20.647210",
+            "locationLongitude": "72.684723",
+            "age": 23,
+            "dob": "01/16/1994"
+        },
+        {
             "_id": "5982d043d0fd613cdb076864",
             "facebookUserId": "1575184835866452",
             "name": "Tejas Raiyani",
@@ -310,7 +337,9 @@ https://shadiswipe.herokuapp.com/api/search
             "phone": null,
             "age": 24,
             "isUpdated": 1,
-            "dob": "01/16/1993"
+            "dob": "01/16/1993",
+            "locationLatitude": "21.198368",
+            "locationLongitude": "72.852539"
         }
     ]
 }
