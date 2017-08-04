@@ -341,3 +341,64 @@ https://shadiswipe.herokuapp.com/api/search
     ]
 }
 ````
+
+### 8. Delete image
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/action` 
+#### Parameter
+* token(String)*
+* action(Integer)* [0/1/2] 0=like ,1=unlike,2=superlike
+* userId(String)* 
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/action
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "Action perform successfully...",
+    "data": {
+        "_id": "5982adb9cf35e000110209ef",
+        "phone": "1111111111",
+        "name": "new",
+        "gender": "male",
+        "aboutYou": "I m new",
+        "language": "Gujarati, Hindi, Kannada, Kashmiri",
+        "maritalStatus": "Single",
+        "cast": "patel",
+        "physicalDisability": "None",
+        "education": "Bachelors",
+        "educationIn": "Architecture",
+        "hobbies": "new",
+        "profession": "nee",
+        "height": "4' 10\"",
+        "sibling": "2",
+        "annualIncome": "<1,00,000",
+        "smoke": "No",
+        "drink": "No",
+        "diet": "Veg",
+        "familyValues": "Conservative",
+        "isUpdated": 1,
+        "locationLatitude": "20.647210",
+        "locationLongitude": "72.684723",
+        "age": 23,
+        "dob": "16/01/1994",
+        "action": {
+            "like": [
+                "5982aa03cf35e000110209eb",
+                "5982d283f3c982001126b003"
+            ],
+            "unlike": [],
+            "superlike": [
+                "5982c867da7d6237671b30e2",
+                "5982d043d0fd613cdb076864"
+            ]
+        }
+    }
+}
+````
