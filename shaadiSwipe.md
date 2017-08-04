@@ -342,7 +342,7 @@ https://shadiswipe.herokuapp.com/api/search
 }
 ````
 
-### 8. Delete image
+### 8. Action image
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/action` 
 #### Parameter
 * token(String)*
