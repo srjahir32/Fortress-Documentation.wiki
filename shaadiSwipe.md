@@ -342,7 +342,7 @@ https://shadiswipe.herokuapp.com/api/search
 }
 ````
 
-### 8. Action image // Like , Unlike ,Superlike
+### 8. Action image // Like, Unlike or Superlike
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/action` 
 #### Parameter
 * token(String)*
