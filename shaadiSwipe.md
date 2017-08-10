@@ -99,6 +99,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser`
 * drink(Sting)
 * diet(Sting)
 * familyValues(Sting)
+* location(String)
 
 **Example:**
 ````
