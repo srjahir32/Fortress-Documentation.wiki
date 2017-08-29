@@ -38,7 +38,7 @@ Send `GET` request to `https://shaadiswipeadmin.herokuapp.com/api/admin/alluser`
 curl -X GET \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  token" \
-https://shaadiswipeadmin.herokuapp.com/admin/signin
+https://shaadiswipeadmin.herokuapp.com/api/admin/alluser
 ````
 **Response:**
 ````    
