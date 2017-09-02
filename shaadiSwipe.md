@@ -403,3 +403,27 @@ https://shadiswipe.herokuapp.com/api/action
     }
 }
 ````
+
+### 9. Create Report
+Send `POST` request to `https://shaadiswipeadmin.herokuapp.com/api/admin/createreport` 
+#### Parameter
+* receiver(String)* // Report to userId
+* report(String)* // Report text 
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H 'token:token'\
+-H "AUTHORIZATION:  \
+https://shaadiswipeadmin.herokuapp.com/api/admin/createreport
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "Report created successfully..."
+}
+````
+
