@@ -408,7 +408,7 @@ https://shadiswipe.herokuapp.com/api/action
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/createreport` 
 #### Parameter
 * receiver(String)* // Report to userId
-* report(String)* // Report text 
+* reason(String)* // reason text 
 
 **Example:**
 ````
