@@ -405,7 +405,7 @@ https://shadiswipe.herokuapp.com/api/action
 ````
 
 ### 9. Create Report
-Send `POST` request to `https://shaadiswipeadmin.herokuapp.com/api/admin/createreport` 
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/createreport` 
 #### Parameter
 * receiver(String)* // Report to userId
 * report(String)* // Report text 
@@ -416,7 +416,7 @@ curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H 'token:token'\
 -H "AUTHORIZATION:  \
-https://shaadiswipeadmin.herokuapp.com/api/admin/createreport
+https://shadiswipe.herokuapp.com/api/createreport
 ````
 **Response:**
 ````    
@@ -427,7 +427,7 @@ https://shaadiswipeadmin.herokuapp.com/api/admin/createreport
 }
 ````
 ### 10. Connection Unmatch
-Send `POST` request to `https://shaadiswipeadmin.herokuapp.com/api/unmatch` 
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/unmatch` 
 #### Parameter
 * connectionId(String)* // Connection id 
 
@@ -437,7 +437,7 @@ curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H 'token:token'\
 -H "AUTHORIZATION:  \
-https://shaadiswipeadmin.herokuapp.com/api/unmatch
+https://shadiswipe.herokuapp.com/api/unmatch
 ````
 **Response:**
 ````    
