@@ -426,4 +426,27 @@ https://shaadiswipeadmin.herokuapp.com/api/admin/createreport
     "message": "Report created successfully..."
 }
 ````
+### 10. Connection Unmatch
+Send `POST` request to `https://shaadiswipeadmin.herokuapp.com/api/unmatch` 
+#### Parameter
+* connectionId(String)* // Connection id 
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H 'token:token'\
+-H "AUTHORIZATION:  \
+https://shaadiswipeadmin.herokuapp.com/api/unmatch
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "Connection unmatch successfully..."
+}
+````
+
+
 
