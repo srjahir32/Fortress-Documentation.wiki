@@ -448,5 +448,26 @@ https://shadiswipe.herokuapp.com/api/unmatch
 }
 ````
 
+### 11. Block user
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/block` 
+#### Parameter
+* userId(String)* 
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H 'token:token'\
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/block
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "User block successfully..."
+}
+````
 
 
