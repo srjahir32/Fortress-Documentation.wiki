@@ -426,7 +426,7 @@ https://shadiswipe.herokuapp.com/api/createreport
     "message": "Report created successfully..."
 }
 ````
-### 10. Connection Unmatch
+### 10. Unmatch Connection
 Send `POST` request to `https://shadiswipe.herokuapp.com/api/unmatch` 
 #### Parameter
 * connectionId(String)* // Connection id 
