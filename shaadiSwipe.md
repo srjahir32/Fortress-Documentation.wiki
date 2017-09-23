@@ -164,7 +164,11 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/settings`
 * pluseUser(String)* [true/false]
 * showMe(String)* [male/female/both]
 * ageRange(String)* [18-25]
+* minimumDistance(String)* [250km] 
 * maximumDistance(String)* [250km]
+* religion(String)*
+* maritalStatus(String)*
+* language(String)*
 * notificationNewMatches(String)* [true/false]
 * notificationMessages(String)* [true/false]
 * notificationMessagesLikes(String)* [true/false]
