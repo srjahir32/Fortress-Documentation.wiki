@@ -476,3 +476,24 @@ https://shadiswipe.herokuapp.com/api/block
 ````
 
 
+
+### 12.Delete user
+Send `POST` request to `https://shadiswipe.herokuapp.com/api/deleteUser` 
+#### Parameter
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H 'token:token'\
+-H "AUTHORIZATION:  \
+https://shadiswipe.herokuapp.com/api/deleteUser
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "User deleted successfully..."
+}
+````
