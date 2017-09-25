@@ -100,6 +100,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser`
 * diet(Sting)
 * familyValues(Sting)
 * location(String)
+* lastonline(String) [1506318910513]
 
 **Example:**
 ````
