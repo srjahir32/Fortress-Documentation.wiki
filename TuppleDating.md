@@ -20,7 +20,7 @@ https://tuppledating.herokuapp.com/signin
     "status": 1,
     "message": "New user created.",
     "newUser": true,
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt1bWJoYW5pYmhhdmVzaDFAZ21haWwuY29tIiwiaWF0IjoxNTA3ODg2MTQwLCJleHAiOjE1MTA0NzgxNDB9.JtP2jJoFhgo2NjZwfnn48utTxTCpJfPLym8WV8ZHiL0",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt1bWJoYW5pYmhhdmVzaDFAZ21haWwuY29tIiwiaWF0IjoxNTA3ODkxOTQ1LCJleHAiOjE1MTA0ODM5NDV9.5xWGzjKhmGXjfjxC4hJCtV--KoKiEyFJq-Q0no8vEes",
     "data": {
         "facebookUserId": "1567673073446854",
         "name": "Bhavesh Kumbhani",
@@ -32,169 +32,13 @@ https://tuppledating.herokuapp.com/signin
         "work": "Software/Web Developer",
         "imgData": [],
         "about_me": "I'm going to change the World using  a-z,A-z,0-9 and special characters.",
-        "show_me": [
-            "female",
-            "male"
-        ],
-        "interest": [
-            {
-                "name": "Epic Facts",
-                "id": "1893257084034216",
-                "created_time": "2017-10-06T01:33:48+0000"
-            },
-            {
-                "name": "Central De Desbloqueio Apple",
-                "id": "1948305982107260",
-                "created_time": "2017-10-04T05:32:02+0000"
-            },
-            {
-                "name": "કિસાન હેલ્પ લાઈન ગુજરાત",
-                "id": "605860173137819",
-                "created_time": "2017-09-26T12:28:37+0000"
-            },
-            {
-                "name": "Eliseu Fermino",
-                "id": "764824390367920",
-                "created_time": "2017-09-21T13:51:47+0000"
-            },
-            {
-                "name": "Loom",
-                "id": "1592632684368216",
-                "created_time": "2017-09-21T13:41:43+0000"
-            },
-            {
-                "name": "CoDesign",
-                "id": "703950066375192",
-                "created_time": "2017-09-21T03:43:25+0000"
-            },
-            {
-                "name": "Gujarat Pariwar",
-                "id": "738144136295680",
-                "created_time": "2017-09-17T06:09:26+0000"
-            },
-            {
-                "name": "Nielsen",
-                "id": "71760418978",
-                "created_time": "2017-09-13T03:52:43+0000"
-            },
-            {
-                "name": "Cisco",
-                "id": "10084673031",
-                "created_time": "2017-09-13T03:51:36+0000"
-            },
-            {
-                "name": "Carbon Black Inc.",
-                "id": "148826431855228",
-                "created_time": "2017-09-13T03:45:00+0000"
-            },
-            {
-                "name": "Modern Tribe",
-                "id": "218733454812092",
-                "created_time": "2017-09-13T03:43:21+0000"
-            },
-            {
-                "name": "eyeo GmbH",
-                "id": "464834097051546",
-                "created_time": "2017-09-13T03:40:57+0000"
-            },
-            {
-                "name": "Automattic",
-                "id": "108458219324470",
-                "created_time": "2017-09-13T03:30:11+0000"
-            },
-            {
-                "name": "YOGA by Mitul Lathiya",
-                "id": "1840554849490989",
-                "created_time": "2017-09-12T16:19:31+0000"
-            },
-            {
-                "name": "Top App Creators",
-                "id": "583291148507498",
-                "created_time": "2017-09-12T14:03:39+0000"
-            },
-            {
-                "name": "Web designer",
-                "id": "329836690773723",
-                "created_time": "2017-09-12T04:18:18+0000"
-            },
-            {
-                "name": "I am an It expert, but not Geek",
-                "id": "198885603542176",
-                "created_time": "2017-09-10T17:16:15+0000"
-            },
-            {
-                "name": "Website Design In India",
-                "id": "212078265922105",
-                "created_time": "2017-09-07T03:44:54+0000"
-            },
-            {
-                "name": "Anne Filippi Pro",
-                "id": "165766643981081",
-                "created_time": "2017-09-06T19:52:02+0000"
-            },
-            {
-                "name": "Dream Broker",
-                "id": "147119588697117",
-                "created_time": "2017-09-04T06:11:43+0000"
-            },
-            {
-                "name": "Iskcon Narasaraopet",
-                "id": "118012122256670",
-                "created_time": "2017-09-02T06:01:29+0000"
-            },
-            {
-                "name": "ScoopNow",
-                "id": "229616320774983",
-                "created_time": "2017-08-31T04:18:48+0000"
-            },
-            {
-                "name": "UET's Einsteins",
-                "id": "1429268157375956",
-                "created_time": "2017-08-30T08:56:21+0000"
-            },
-            {
-                "name": "anwalt.de - Karriere",
-                "id": "214395962347153",
-                "created_time": "2017-08-28T08:27:21+0000"
-            },
-            {
-                "name": "જલ્સા કરોને જેંતીલાલ Jalsa Karo ne Jentilal",
-                "id": "217455371602626",
-                "created_time": "2017-08-27T07:34:08+0000"
-            }
-        ],
-        "education": [
-            {
-                "school": {
-                    "id": "454767477887309",
-                    "name": "gnandeep"
-                },
-                "type": "High School",
-                "id": "1632005443680283"
-            },
-            {
-                "school": {
-                    "id": "139023606115026",
-                    "name": "SVS High School"
-                },
-                "type": "High School",
-                "id": "1386153138265516"
-            },
-            {
-                "school": {
-                    "id": "1478197995730414",
-                    "name": "BCA collage sabargam"
-                },
-                "type": "College",
-                "year": {
-                    "id": "105576766163075",
-                    "name": "2015"
-                },
-                "id": "1382799651934198"
-            }
-        ],
+        "location": "",
+        "locationLatitude": "",
+        "locationLongitude": "",
+        "interest": "Epic Facts, Central De Desbloqueio Apple, કિસાન હેલ્પ લાઈન ગુજરાત, Eliseu Fermino, Loom, CoDesign, Gujarat Pariwar, Nielsen, Cisco, Carbon Black Inc., Modern Tribe, eyeo GmbH, Automattic, YOGA by Mitul Lathiya, Top App Creators, Web designer, I am an It expert, but not Geek, Website Design In India, Anne Filippi Pro, Dream Broker, Iskcon Narasaraopet, ScoopNow, UET's Einsteins, anwalt.de - Karriere, જલ્સા કરોને જેંતીલાલ Jalsa Karo ne Jentilal",
+        "education": "BCA collage sabargam",
         "isDeleted": false,
-        "_id": "59e0843cee2cb76e17d17338"
+        "_id": "59e09ae96038aa02927d97c6"
     }
 }
 ````
