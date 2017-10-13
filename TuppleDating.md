@@ -20,7 +20,7 @@ https://tuppledating.herokuapp.com/signin
     "status": 1,
     "message": "New user created.",
     "newUser": true,
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt1bWJoYW5pYmhhdmVzaDFAZ21haWwuY29tIiwiaWF0IjoxNTA3ODkxOTQ1LCJleHAiOjE1MTA0ODM5NDV9.5xWGzjKhmGXjfjxC4hJCtV--KoKiEyFJq-Q0no8vEes",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpX....",
     "data": {
         "facebookUserId": "1567673073446854",
         "name": "Bhavesh Kumbhani",
@@ -63,13 +63,27 @@ https://tuppledating.herokuapp.com/phoneSignin
 ````    
  {
     "code": 200,
-    "status": "success",
-    "message": "New user created",
+    "status": 1,
+    "message": "New user created.",
     "newUser": true,
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwaG9uZSI6IjkwOTk...",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Imt1bWJoYW5pYmhhdmVzaDFAZ21haWwuY29tIiwiaWF0IjoxNTA3ODkxOTQ1LCJleHAiOjE1MTA0ODM5NDV9.5xWGzjKhmGXjfjxC4hJCtV--KoKiEyFJq-Q0no8vEes",
     "data": {
-        "phone": "9099414493",
-        "_id": "597f303fcc2dc97cde26a888"
+        "name": "",
+        "email": "",
+        "gender": "",
+        "phone": "9876543210",
+        "dob": "",
+        "age": "",
+        "work": "",
+        "imgData": [],
+        "about_me": "",
+        "location": "",
+        "locationLatitude": "",
+        "locationLongitude": "",
+        "interest": "",
+        "education": "",
+        "isDeleted": false,
+        "_id": "59e09ae96038aa02927d97c7"
     }
 }
 ````
