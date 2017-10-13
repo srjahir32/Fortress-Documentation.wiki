@@ -1,7 +1,8 @@
+
 ## Facebook apis
 
 ### 1. Login using facebook token
-Send `POST` request to `https://shadiswipe.herokuapp.com/signin` 
+Send `POST` request to `https://tuppledating.herokuapp.com/signin` 
 #### Parameter
 * accessToken(String)
 
@@ -10,7 +11,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/signin`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/signin
+https://tuppledating.herokuapp.com/signin
 ````
 **Response:**
 ````    
@@ -203,7 +204,7 @@ https://shadiswipe.herokuapp.com/signin
 ## Phone api
 
 ### 1. Login using phone number
-Send `POST` request to `https://shadiswipe.herokuapp.com/phoneSignin` 
+Send `POST` request to `https://tuppledating.herokuapp.com/phoneSignin` 
 #### Parameter
 * phone(String/Number)
 
@@ -212,7 +213,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/phoneSignin`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/phoneSignin
+https://tuppledating.herokuapp.com/phoneSignin
 ````
 **Response:**
 ````    
@@ -231,7 +232,7 @@ https://shadiswipe.herokuapp.com/phoneSignin
 ## For Both
 
 ### 1. Edit User Details
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/editUser` 
 #### Parameter
 * token(String)*
 * facebookUserLink(Sting)
@@ -273,7 +274,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/editUser`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/editUser
+https://tuppledating.herokuapp.com/editUser
 ````
 **Response:**
 ````    
@@ -295,7 +296,7 @@ https://shadiswipe.herokuapp.com/editUser
 }
 ````
 ### 2. Get User Details
-Send `GET` request to `https://shadiswipe.herokuapp.com/api/viewDetails` 
+Send `GET` request to `https://tuppledating.herokuapp.com/api/viewDetails` 
 #### Parameter
 * token(String)
 
@@ -303,7 +304,7 @@ Send `GET` request to `https://shadiswipe.herokuapp.com/api/viewDetails`
 ````
 curl -X GET \
 -H "token:token(String)  \
-https://shadiswipe.herokuapp.com/api/viewDetails
+https://tuppledating.herokuapp.com/api/viewDetails
 ````
 **Response:**
 ````    
@@ -325,7 +326,7 @@ https://shadiswipe.herokuapp.com/api/viewDetails
 }
 ````
 ### 3. Settings
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/settings` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/settings` 
 #### Parameter
 * token(String)*
 * pluseUser(String)* [true/false]
@@ -347,7 +348,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/settings`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/settings
+https://tuppledating.herokuapp.com/api/settings
 ````
 **Response:**
 ````    
@@ -371,7 +372,7 @@ https://shadiswipe.herokuapp.com/api/settings
 ````
 
 ### 4. Get Settings
-Send `GET` request to `https://shadiswipe.herokuapp.com/api/getsettings` 
+Send `GET` request to `https://tuppledating.herokuapp.com/api/getsettings` 
 #### Parameter
 * token(String)*
 
@@ -379,7 +380,7 @@ Send `GET` request to `https://shadiswipe.herokuapp.com/api/getsettings`
 ````
 curl -X GET \
 -H "token:token(String) \
-https://shadiswipe.herokuapp.com/api/getsettings
+https://tuppledating.herokuapp.com/api/getsettings
 ````
 **Response:**
 ````    
@@ -403,7 +404,7 @@ https://shadiswipe.herokuapp.com/api/getsettings
 ````
 
 ### 5. Upload image
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/uploadPhoto` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/uploadPhoto` 
 #### Parameter
 * token(String)*
 * file(String)* ["/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQ..."] Byte64 code of image , image type must be jpg
@@ -413,7 +414,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/uploadPhoto`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/uploadPhoto
+https://tuppledating.herokuapp.com/api/uploadPhoto
 ````
 **Response:**
 ````    
@@ -430,7 +431,7 @@ https://shadiswipe.herokuapp.com/api/uploadPhoto
 ````
 
 ### 6. Delete image
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/deletePhoto` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/deletePhoto` 
 #### Parameter
 * token(String)*
 * imgId(String)* 
@@ -440,7 +441,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/deletePhoto`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/deletePhoto
+https://tuppledating.herokuapp.com/api/deletePhoto
 ````
 **Response:**
 ````    
@@ -452,7 +453,7 @@ https://shadiswipe.herokuapp.com/api/deletePhoto
 ````
 
 ### 7. Search users
-Send `GET` request to `https://shadiswipe.herokuapp.com/api/search` 
+Send `GET` request to `https://tuppledating.herokuapp.com/api/search` 
 #### Parameter
 * token(String)*
 
@@ -460,7 +461,7 @@ Send `GET` request to `https://shadiswipe.herokuapp.com/api/search`
 ````
 curl -X GET \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/search
+https://tuppledating.herokuapp.com/api/search
 ````
 **Response:**
 ````    
@@ -515,7 +516,7 @@ https://shadiswipe.herokuapp.com/api/search
 ````
 
 ### 8. Action image // Like, Unlike or Superlike
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/action` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/action` 
 #### Parameter
 * token(String)*
 * action(Integer)* [0/1/2] 0=like ,1=unlike,2=superlike
@@ -526,7 +527,7 @@ Send `POST` request to `https://shadiswipe.herokuapp.com/api/action`
 curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/action
+https://tuppledating.herokuapp.com/api/action
 ````
 **Response:**
 ````    
@@ -576,7 +577,7 @@ https://shadiswipe.herokuapp.com/api/action
 ````
 
 ### 9. Create Report
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/createreport` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/createreport` 
 #### Parameter
 * receiver(String)* // Report to userId
 * reason(String)* // reason text 
@@ -587,7 +588,7 @@ curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H 'token:token'\
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/createreport
+https://tuppledating.herokuapp.com/api/createreport
 ````
 **Response:**
 ````    
@@ -598,7 +599,7 @@ https://shadiswipe.herokuapp.com/api/createreport
 }
 ````
 ### 10. Unmatch Connection
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/unmatch` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/unmatch` 
 #### Parameter
 * connectionId(String)* // Connection id 
 
@@ -608,7 +609,7 @@ curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H 'token:token'\
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/unmatch
+https://tuppledating.herokuapp.com/api/unmatch
 ````
 **Response:**
 ````    
@@ -620,7 +621,7 @@ https://shadiswipe.herokuapp.com/api/unmatch
 ````
 
 ### 11. Block user
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/block` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/block` 
 #### Parameter
 * userId(String)* 
 
@@ -630,7 +631,7 @@ curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H 'token:token'\
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/block
+https://tuppledating.herokuapp.com/api/block
 ````
 **Response:**
 ````    
@@ -644,7 +645,7 @@ https://shadiswipe.herokuapp.com/api/block
 
 
 ### 12.Delete user
-Send `POST` request to `https://shadiswipe.herokuapp.com/api/deleteUser` 
+Send `POST` request to `https://tuppledating.herokuapp.com/api/deleteUser` 
 #### Parameter
 
 **Example:**
@@ -653,7 +654,7 @@ curl -X POST \
 -H 'Content-Type: application/x-www-form-urlencoded' \
 -H 'token:token'\
 -H "AUTHORIZATION:  \
-https://shadiswipe.herokuapp.com/api/deleteUser
+https://tuppledating.herokuapp.com/api/deleteUser
 ````
 **Response:**
 ````    
