@@ -93,39 +93,21 @@ https://tuppledating.herokuapp.com/phoneSignin
 Send `POST` request to `https://tuppledating.herokuapp.com/api/editUser` 
 #### Parameter
 * token(String)*
-* facebookUserLink(Sting)
-* name(Sting)
-* phone(Integer)
-* username(Sting)
-* gender(Sting)
-* dob(Sting)
-* password(Sting)
-* description(Sting)
-* aboutyou(String)
-* language(String)
-* materialStatus(Sting)
-* city(Sting)
-* state(Sting)
-* locationLatitude(Sting)
-* locationLongitude(Sting)
-* profileImage(Sting)
-* age(Integer)
-* religion(Sting)
-* caste(Sting)
-* physicalDisability(Sting)
-* education(Sting)
-* education_in(Sting)
-* hobbies(Sting)
-* profession(Sting)
-* height(Sting)
-* siblings(Sting)
-* annualIncome(Sting)
-* smoke(Sting)
-* drink(Sting)
-* diet(Sting)
-* familyValues(Sting)
-* location(String)
-* lastonline(String) [1506318910513]
+* name 
+* gender
+* dob
+* location
+* password 
+* about_me 
+* locationLatitude 
+* locationLongitude
+* education
+* work
+* interest
+* user_type 
+* lastonline 
+* numberoflikes 
+* isDeleted
 
 **Example:**
 ````
@@ -143,12 +125,7 @@ https://tuppledating.herokuapp.com/editUser
     "data": [
         {
             "_id": "597c78f9f99f9d0fadd700f4",
-            "fb_id": "1575184835866452",
-            "name": "Tejas Raiyani",
-            "email": "traiyani75@gmail.com",
-            "gender": "male",
-            "birthday": "01/16/1993",
-            "city": "ahmdabad"
+            "name": "Tejas Raiyani"
         }
     ]
 }
@@ -168,19 +145,27 @@ https://tuppledating.herokuapp.com/api/viewDetails
 ````    
 {
     "code": 200,
-    "status": "success",
+    "status": 1,
     "message": "User details get.",
-    "data": [
-        {
-            "_id": "597c78f9f99f9d0fadd700f4",
-            "fb_id": "1575184835866452",
-            "name": "Tejas Raiyani",
-            "email": "traiyani75@gmail.com",
-            "gender": "male",
-            "birthday": "01/16/1993",
-            "city": "ahmdabad"
-        }
-    ]
+    "data": {
+        "_id": "59e09ae96038aa02927d97c6",
+        "facebookUserId": "1567673073446854",
+        "name": "Bhavesh Kumbhani",
+        "email": "kumbhanibhavesh1@gmail.com",
+        "gender": "male",
+        "phone": null,
+        "dob": "30/04/1994",
+        "age": 23,
+        "work": "Software/Web Developer",
+        "imgData": [],
+        "about_me": "I'm going to change the World using  a-z,A-z,0-9 and special characters.",
+        "location": "",
+        "locationLatitude": "",
+        "locationLongitude": "",
+        "interest": "Epic Facts, Central De Desbloqueio Apple, કિસાન હેલ્પ લાઈન ગુજરાત, Eliseu Fermino, Loom, CoDesign, Gujarat Pariwar, Nielsen, Cisco, Carbon Black Inc., Modern Tribe, eyeo GmbH, Automattic, YOGA by Mitul Lathiya, Top App Creators, Web designer",
+        "education": "BCA collage sabargam",
+        "isDeleted": false
+    }
 }
 ````
 ### 3. Settings
