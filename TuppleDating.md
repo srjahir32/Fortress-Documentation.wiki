@@ -172,19 +172,15 @@ https://tuppledating.herokuapp.com/api/viewDetails
 Send `POST` request to `https://tuppledating.herokuapp.com/api/settings` 
 #### Parameter
 * token(String)*
-* pluseUser(String)* [true/false]
 * showMe(String)* [male/female/both]
 * ageRange(String)* [18-25]
 * minimumDistance(String)* [250km] 
 * maximumDistance(String)* [250km]
-* religion(String)*
-* maritalStatus(String)*
-* language(String)*
 * notificationNewMatches(String)* [true/false]
 * notificationMessages(String)* [true/false]
-* notificationMessagesLikes(String)* [true/false]
-* notificationSuperLikes(String)* [true/false]
-
+* showMymobile(String)* [true/false]
+* showMylocation(String)* [true/false]
+* showMyage(String)* [true/false]
 
 **Example:**
 ````
@@ -197,19 +193,19 @@ https://tuppledating.herokuapp.com/api/settings
 ````    
 {
     "code": 200,
-    "status": "success",
-    "message": "setting created successfully... ",
-    "newData": true,
+    "status": 1,
+    "message": "setting updated successfully... ",
+    "newData": false,
     "data": {
-        "userID": "597f303fcc2dc97cde26a8",
-        "pluseUser": "true",
-        "showMe": "male",
+        "userID": "59e09ae96038aa02927d97c6",
         "ageRange": "18-25",
-        "maximumDistance": "250km",
+        "maximumDistance": "500km",
+        "minimumDistance": "100km",
         "notificationNewMatches": "true",
         "notificationMessages": "true",
-        "notificationMessagesLikes": "true",
-        "notificationSuperLikes": "true"
+        "showMymobile": "false",
+        "showMylocation": "true",
+        "showMyage": "true"
     }
 }
 ````
@@ -232,16 +228,17 @@ https://tuppledating.herokuapp.com/api/getsettings
     "status": 1,
     "message": "setting data get successfully...",
     "data": {
-        "_id": "59801501a63e0a1c9a86bb7a",
-        "userID": "597f18d121745465ca4358a3",
-        "pluseUser": true,
-        "showMe": "female",
+        "_id": "59e09ae96038aa02927d97c7",
+        "userID": "59e09ae96038aa02927d97c6",
+        "showMe": null,
         "ageRange": "18-25",
-        "maximumDistance": "50km",
-        "notificationNewMatches": true,
-        "notificationMessages": true,
-        "notificationMessagesLikes": false,
-        "notificationSuperLikes": true
+        "maximumDistance": "500km",
+        "minimumDistance": "100km",
+        "notificationNewMatches": "true",
+        "notificationMessages": "true",
+        "showMymobile": "false",
+        "showMylocation": "true",
+        "showMyage": "true"
     }
 }
 ````
