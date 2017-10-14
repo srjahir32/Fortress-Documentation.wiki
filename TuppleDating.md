@@ -174,8 +174,7 @@ Send `POST` request to `https://tuppledating.herokuapp.com/api/settings`
 * pluseUser(String)* [true/false]
 * showMe(String)* [male/female/both]
 * ageRange(String)* [18-25]
-* minimumDistance(String)* [250km] 
-* maximumDistance(String)* [250km]
+* distance(String)* [250km] 
 * notificationNewMatches(String)* [true/false]
 * notificationMessages(String)* [true/false]
 * showMymobile(String)* [true/false]
@@ -201,8 +200,7 @@ https://tuppledating.herokuapp.com/api/settings
         "ageRange": "18-25",
         "pluseUser":"false",
         "showMe":"both",
-        "maximumDistance": "500km",
-        "minimumDistance": "100km",
+        "distance": "500km",
         "notificationNewMatches": "true",
         "notificationMessages": "true",
         "showMymobile": "false",
@@ -235,8 +233,7 @@ https://tuppledating.herokuapp.com/api/getsettings
         "pluseUser":"false",
         "showMe": "both",
         "ageRange": "18-25",
-        "maximumDistance": "500km",
-        "minimumDistance": "100km",
+        "distance": "500km",
         "notificationNewMatches": "true",
         "notificationMessages": "true",
         "showMymobile": "false",
