@@ -198,6 +198,8 @@ https://tuppledating.herokuapp.com/api/settings
     "data": {
         "userID": "59e09ae96038aa02927d97c6",
         "ageRange": "18-25",
+        "pluseUser":"false",
+        "showMe":"both",
         "maximumDistance": "500km",
         "minimumDistance": "100km",
         "notificationNewMatches": "true",
