@@ -97,7 +97,6 @@ Send `POST` request to `https://tuppledating.herokuapp.com/api/editUser`
 * gender
 * dob
 * location
-* password 
 * about_me 
 * locationLatitude 
 * locationLongitude
@@ -153,7 +152,7 @@ https://tuppledating.herokuapp.com/api/viewDetails
         "name": "Bhavesh Kumbhani",
         "email": "kumbhanibhavesh1@gmail.com",
         "gender": "male",
-        "phone": null,
+        "phone": "",
         "dob": "30/04/1994",
         "age": 23,
         "work": "Software/Web Developer",
@@ -230,7 +229,7 @@ https://tuppledating.herokuapp.com/api/getsettings
     "data": {
         "_id": "59e09ae96038aa02927d97c7",
         "userID": "59e09ae96038aa02927d97c6",
-        "showMe": null,
+        "showMe": "",
         "ageRange": "18-25",
         "maximumDistance": "500km",
         "minimumDistance": "100km",
