@@ -171,6 +171,7 @@ https://tuppledating.herokuapp.com/api/viewDetails
 Send `POST` request to `https://tuppledating.herokuapp.com/api/settings` 
 #### Parameter
 * token(String)*
+* pluseUser(String)* [true/false]
 * showMe(String)* [male/female/both]
 * ageRange(String)* [18-25]
 * minimumDistance(String)* [250km] 
@@ -231,7 +232,8 @@ https://tuppledating.herokuapp.com/api/getsettings
     "data": {
         "_id": "59e09ae96038aa02927d97c7",
         "userID": "59e09ae96038aa02927d97c6",
-        "showMe": "",
+        "pluseUser":"false",
+        "showMe": "both",
         "ageRange": "18-25",
         "maximumDistance": "500km",
         "minimumDistance": "100km",
