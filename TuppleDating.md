@@ -504,3 +504,33 @@ https://tuppledating.herokuapp.com/api/deleteUser
     "message": "User deleted successfully..."
 }
 ````
+
+
+### 13.Whos like me
+Send `POST` request to `https://tuppledating.herokuapp.com/api/whoslikeme` 
+#### Parameter
+
+**Example:**
+````
+curl -X POST \
+-H 'Content-Type: application/x-www-form-urlencoded' \
+-H 'token:token'\
+-H "AUTHORIZATION:  \
+https://tuppledating.herokuapp.com/api/whoslikeme
+````
+**Response:**
+````    
+{
+    "code": 200,
+    "status": 1,
+    "message": "User found successfully",
+    "data": [
+        {
+            "_id": "59e0abe1c26540001289206d",
+            "facebookUserId": "1475397992513916",
+            "name": "Nihal Desai",
+            "email": "nihalde22@gmail.com",
+            "gender": "male",
+            "phone": "",
+            ....
+````
